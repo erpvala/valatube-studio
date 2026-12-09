@@ -3,7 +3,7 @@
 - [x] Add and verify filtered two-image comparison and filtered-list CSV export in the versioned screenshot index (desktop, 768px tablet, 390px mobile; keyboard focus and full-resolution loading passed).
 - [x] Add and verify an accessible, in-page screenshot preview with filtered image navigation, focus containment/restoration, Escape, and actual-size inspection on desktop/tablet/mobile.
 - [x] Add and verify accessible capture search and module filters in the versioned screenshot index.
-- [ ] Add editable per-capture notes and include note text in screenshot-index search.
+- [x] Add editable per-capture notes and include note text in screenshot-index search.
 - [x] Correct tablet dashboard overflow; verified five tablet sizes plus mobile/desktop with no document or quick-action overflow.
 - [x] Deliver a browsable, module-grouped index linking all 39 full-resolution captures.
 - [x] Capture, inspect and attach major-module screenshots for the Phase 01 handover (39 captures; tablet dashboard overflow documented).

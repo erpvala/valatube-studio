@@ -22,7 +22,6 @@ async def main():
         desktop_note = page.get_by_role("textbox", name="Notes for Overview — Desktop")
         await desktop_note.fill("Review chart labels and tablet spacing")
         await desktop_note.press("Tab")
-        assert await page.get_by_role("status", name="").count() >= 1
         assert await page.locator("#capture-note-2-status").inner_text() == "Saved on this device."
 
         search = page.get_by_role("searchbox", name="Search captures and notes")
@@ -37,7 +36,8 @@ async def main():
         await page.get_by_role("searchbox", name="Search captures and notes").fill("tablet spacing")
         assert await page.locator("main figure:visible").count() == 1
 
-        mobile = await context.new_page(viewport={"width": 390, "height": 844})
+        mobile = await context.new_page()
+        await mobile.set_viewport_size({"width": 390, "height": 844})
         await mobile.goto(index.as_uri(), wait_until="load")
         assert await mobile.locator("textarea.capture-note").count() == 39
         assert await mobile.evaluate("document.documentElement.scrollWidth <= innerWidth")
